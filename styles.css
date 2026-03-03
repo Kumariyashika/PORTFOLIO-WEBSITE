@@ -1,0 +1,138 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    height: 100vh;
+    width: 100;
+    background-color: aqua;
+}
+
+:root{
+    --maincolor--: linear-gradient(90deg, rgb(72, 74, 158) 0%, rgba(87,199,133,1)50%, rgba(237,221,83,1)100%);
+    --front-color--: #fff;
+    --nav-color--: rgba(211, 222, 215, 0.85);
+    --secondary-font-color--: rgba(30,41,59,0.9);
+}
+
+.page1{
+    width: 100%;
+    height: 100vh;
+    background: var(--maincolor--);
+}
+
+.page1 .navbar{
+    width: 100%;
+    height: 10vh;
+    background:var(--nav-color--) ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2vw;
+    
+
+}
+.navbar .logo h1{
+    font-size: 2vw;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+ul a{
+    text-decoration: none;
+
+}
+
+.navbar ul{
+    display: flex;
+    gap: 4vw;
+}
+
+ul li{
+    list-style: none;
+    font-size: 1.2vw;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    cursor: pointer;
+    position: relative;
+}
+
+ul li::before{
+    content: "";
+    width: 0;
+    height: 0.2vh;
+    background-color: blue;
+    position: absolute;
+    bottom: 0;
+    transition: all 0.4s linear;
+    
+
+}
+
+ul li:hover::before{
+    width: 100%;
+}
+.userinfo{
+    width: 100%;
+    height:60vh ;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.left p{
+    margin-top: 40px;
+}
+ .left .btn{
+    margin-top: 50px;
+ }
+
+ .left .button{
+    padding: 10px 30px;
+    outline: none;
+    background-color: transparent;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    color: var(--front-color--);
+    text-transform: capitalize;
+    cursor: pointer;
+
+ }
+
+
+.userinfo .left{
+    width: 47%;
+    height: inherit;
+    padding: 90px 60px;
+    color: var(--front-color--);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.userinfo .right{
+    width: 47%;
+    height: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right .frame{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 18px solid #fff;
+     overflow: hidden;
+}
+
+.image{
+    width: 100%;
+    height: 100%;
+    
+}
+
+.image img{
+    width: 100px;
+    height: 100%;
+    object-fit: cover; 
+    object-position: center;
+}
